@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>表格导出助手 — 隐私政策</title>
+<style>
+  body { max-width: 760px; margin: 40px auto; padding: 0 20px; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; color: #222; line-height: 1.8; }
+  h1 { font-size: 22px; border-bottom: 1px solid #eee; padding-bottom: 12px; }
+  h2 { font-size: 16px; margin-top: 28px; }
+  .updated { color: #888; font-size: 13px; }
+  .note { background: #f7f7f7; border-left: 3px solid #185fa5; padding: 10px 14px; font-size: 14px; }
+</style>
+</head>
+<body>
+
+<h1>表格导出助手 · 隐私政策</h1>
+<p class="updated">最后更新：2026 年 12 月 6 日</p>
+
+<div class="note">
+  一句话：本扩展不会自动联网、不收集个人信息、不上传任何表格内容。你页面上看到什么，就导出什么，全程只在你自己的浏览器里发生。
+</div>
+
+<h2>1. 网络请求</h2>
+<p>本扩展<strong>不会自动发起任何网络请求</strong>，不连接任何服务器，不包含任何统计 SDK、广告脚本或远程配置。安装后即使断网，表格导出功能也能正常使用。也没有「检查更新」这类后台联网行为。</p>
+<p>唯一的联网动作是：<strong>你自己点击「购买永久授权」按钮</strong>时，浏览器会打开作者的爱发电页面。这是一个由你主动触发的普通网页跳转，在此之前扩展不会访问该地址，也不会把你表格里的任何内容一起带过去。</p>
+
+<h2>2. 数据处理位置</h2>
+<p>所有表格数据处理都在<strong>你的浏览器本机</strong>完成。读取范围严格限定为：你点击扩展图标的那一刻，<strong>当前标签页上已经渲染出来的标准表格文本</strong>。扩展不会在后台读取其他标签页，不会读取浏览历史、Cookie 或登录态。</p>
+
+<h2>3. 本地存储</h2>
+<p>扩展在本机保存三类数据，均<strong>不上传、不与账号关联、不用于识别身份</strong>：</p>
+<ul>
+  <li>一个<strong>Excel 导出次数计数器</strong>，用于实现免费体验额度（CSV 导出不计数、不限次数）。</li>
+  <li><strong>授权激活状态</strong>：一个已激活 / 未激活标记，以及<strong>你自己粘贴的授权码原文</strong>。保存码原文是为了在每次打开扩展时用本机 WebCrypto 重新验签，使作者吊销的码能及时失效。码的验证完全在你的浏览器本机完成，<strong>不发送到任何服务器</strong>；授权码不包含你的任何个人信息，只是一串随机字符。</li>
+  <li>一个<strong>界面偏好标记</strong>：你是否手动关闭了「已授权」提示条（真 / 假）。它只用于下次打开扩展时不再重复显示同一条提示，<strong>不含任何个人信息</strong>，也不代表授权状态。</li>
+</ul>
+<p>这些数据只存在于你自己的浏览器 <code>chrome.storage</code> 中。清除浏览器站点数据后即归零。扩展不保存你的表格内容、不保存导出历史。</p>
+
+<h2>4. 收集的个人信息</h2>
+<p>我们<strong>不收集姓名、邮箱、账号、Cookie、浏览历史或任何个人信息</strong>。不出售给第三方，不用于广告投放，不用于信用评估。上一条所述的本地计数器与激活标记不属于个人信息。</p>
+
+<h2>5. 权限说明</h2>
+<p>扩展只申请三项权限：</p>
+<ul>
+  <li><code>activeTab</code>：仅在你点击工具栏图标时，获得对当前标签页的一次性访问权。</li>
+  <li><code>scripting</code>：在你点击图标后，向当前标签页注入扫描脚本，读取已渲染的表格文本并生成 CSV 或 Excel 文件。</li>
+  <li><code>storage</code>：仅在本机保存上述导出次数计数器、授权激活标记与授权码原文。</li>
+</ul>
+<p>三项权限都只在主动点击后触发或有明确的本地用途，没有后台联网行为。</p>
+
+<h2>6. 账号与客服</h2>
+<p>本扩展没有账号体系，无需注册或登录（购买授权通过爱发电完成，那是独立第三方平台，受其自身隐私政策约束）。如有问题或隐私投诉，请通过商店页面的开发者联系方式联系我，我会在 15 个工作日内响应。</p>
+
+</body>
+</html>
